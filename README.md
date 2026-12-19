@@ -1,12 +1,6 @@
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bsunanda/)
-[![ServiceNow](https://img.shields.io/badge/ServiceNow-Profile-lightgrey?style=flat&logo=servicenow&logoColor=white)](https://nowlearning.servicenow.com/lxp?id=nl_public&user=sbalkunde1341275)
-[![Notion](https://img.shields.io/badge/Notion-Workspace-black?style=flat&logo=notion&logoColor=white)](https://www.notion.so/Sunanda-Ganpati-Balkunde-fb3b35e67b064d3d8cc2117039c84f17)
-[![Email](https://img.shields.io/badge/Email-Contact-blue?style=flat&logo=gmail&logoColor=white)](mailto:sbalkunde@hawk.iit.edu)
-
 \<h1 align="center">Hi, I'm Sunanda Balkunde 👋\</h1>
 
-\<h3 align="center">AI-Driven IT Service Management | Digital Transformation | Enterprise Operations\</h3>
+\<h3 align="center">AI-Driven IT Service Management | Digital Transformation | Enterprise Technology\</h3>
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/sgbalkunde](https://github.com/sgbalkunde)">
@@ -21,23 +15,21 @@
 
 ## 🚀 About Me
 
-I am an IT Service Management and Digital Transformation professional with 10+ years of experience across enterprise technology, IT operations, service delivery, and business process optimization.
+I am an IT Service Management and Digital Transformation professional with 10+ years of experience in enterprise technology, IT operations, service delivery, and business process optimization.
 
-My professional interests focus on bringing together **Artificial Intelligence, IT Service Management, Data Analytics, and Digital Automation** to build intelligent, resilient, and efficient enterprise operations.
+My professional focus is on combining **Artificial Intelligence, IT Service Management, Data Analytics, and Intelligent Automation** to create efficient, resilient, and data-driven enterprise operations.
 
 I am particularly interested in applying emerging technologies to complex IT environments, including regulated industries and pharmaceutical manufacturing.
 
-🎓 **Education:** M.S. in Information Technology & Management — Illinois Institute of Technology
-
-💼 **Professional Experience:** Enterprise IT Operations | Service Delivery | ITSM | Digital Transformation
-
-🌱 **Currently Exploring:** Generative AI, Predictive Analytics, Intelligent Automation, and AI-powered ITSM.
-
-🎯 **Mission:** Transform traditional IT service management into intelligent, data-driven, and proactive enterprise operations.
+- 🎓 **Education:** M.S. in Information Technology & Management, Illinois Institute of Technology.
+- 💼 **Experience:** Enterprise IT Operations | Service Delivery | ITSM | Digital Transformation.
+- 🧠 **Interests:** Generative AI, AI Agents, Predictive Analytics, and Intelligent Automation.
+- ⚙️ **Specialization:** ITIL, ServiceNow, Power BI, Microsoft Power Platform, and Enterprise Service Management.
+- 🎯 **Mission:** Transform traditional IT operations into intelligent, proactive, and data-driven enterprise services.
 
 ---
 
-## 💡 Areas of Expertise & Interest
+## 💡 Areas of Expertise
 
 | Domain                      | Focus Areas                                                      |
 | --------------------------- | ---------------------------------------------------------------- |
@@ -47,41 +39,49 @@ I am particularly interested in applying emerging technologies to complex IT env
 | Pharmaceutical Technology   | GMP IT Operations, Manufacturing Systems, Operational Resilience |
 | Data & Analytics            | Power BI, SQL, Python, Operational Intelligence                  |
 | Intelligent Automation      | Microsoft Power Platform, Power Automate                         |
-| Enterprise Platforms        | ServiceNow, ITSM Tools, Workflow Automation                      |
+| Enterprise Platforms        | ServiceNow, ITSM, Workflow Automation                            |
 
 ---
 
-## 🛠️ Technology & Tools
+## 🛠️ Technology Stack
 
 **ITSM & Enterprise Platforms**
 
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge\&logo=servicenow\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/ITIL-005A9C?style=for-the-badge](https://img.shields.io/badge/ITIL-005A9C?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Microsoft_Power_Platform-742774?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Microsoft_Power_Platform-742774?style=for-the-badge\&logo=microsoft\&logoColor=white)" />
+\</p>
 
 **Data & Analytics**
 
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+\</p>
 
 **AI & Automation**
 
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge\&logo=powerautomate\&logoColor=white)" />
+\</p>
 
 **Development & Collaboration**
 
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
+\</p>
 
 ---
 
-## 🔬 Featured Projects & Innovation
+## 🔬 Projects & Innovation
 
-I use this space to develop and share practical frameworks, technical demonstrations, analytical solutions, and research related to enterprise technology.
+I use this space to develop and share practical technology solutions, technical demonstrations, analytical frameworks, and research focused on enterprise transformation.
 
 ### 1. AI-Powered ITSM Intelligence
 
@@ -89,21 +89,21 @@ Exploring AI-driven incident classification, duplicate detection, knowledge reco
 
 ### 2. Pharmaceutical Manufacturing IT Resilience
 
-Developing frameworks for IT operational resilience, manufacturing technology governance, incident management, and service continuity in regulated environments.
+Developing frameworks for manufacturing IT governance, operational resilience, incident management, and service continuity in regulated environments.
 
 ### 3. Predictive Incident & Problem Management
 
-Exploring data analytics and machine learning techniques to identify recurring incidents, operational trends, and potential service disruptions.
+Applying data analytics and machine learning concepts to identify recurring incidents, operational trends, and potential service disruptions.
 
 ### 4. Enterprise Service Delivery Analytics
 
-Building analytical frameworks for SLA monitoring, service performance, operational KPIs, and continual service improvement.
+Developing analytical frameworks for SLA monitoring, service performance, operational KPIs, and continual service improvement.
 
 ### 5. Intelligent Workflow Automation
 
 Exploring Microsoft Power Platform and automation opportunities to streamline enterprise IT service delivery.
 
-*Projects are being developed using public, synthetic, or independently created datasets.*
+*Projects are developed using public information, synthetic datasets, and independently created examples. No confidential employer information is included.*
 
 ---
 
@@ -111,30 +111,31 @@ Exploring Microsoft Power Platform and automation opportunities to streamline en
 
 **Education**
 
-- Master of Science — Information Technology & Management, Illinois Institute of Technology.
+- Master of Science in Information Technology & Management — Illinois Institute of Technology.
 
 **Professional Certifications**
 
-- ITIL Intermediate
 - ITIL Foundation
+- ITIL Intermediate
 - EXIN SIAM
 - Microsoft Power Platform Fundamentals
 
 ---
 
-## 📈 What I'm Working Toward
+## 🌱 Current Focus
 
 - Building AI-powered enterprise ITSM solutions.
 - Exploring predictive and proactive IT operations.
 - Advancing digital transformation in regulated industries.
 - Developing reusable enterprise automation frameworks.
+- Exploring the intersection of AI, ITIL, and pharmaceutical manufacturing technology.
 - Contributing practical knowledge and open-source resources to the technology community.
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+## 🤝 Let's Connect
 
-I am interested in connecting with professionals, researchers, and technology enthusiasts working in:
+I am interested in collaborating with professionals, researchers, and technology enthusiasts working in:
 
 - Artificial Intelligence & Generative AI
 - Enterprise IT Service Management
@@ -144,4 +145,4 @@ I am interested in connecting with professionals, researchers, and technology en
 
 \<p align="center">   \<a href="[https://github.com/sgbalkunde](https://github.com/sgbalkunde)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
 
-\<p align="center">   \<i>Building intelligent systems. Improving enterprise operations. Creating measurable impact.\</i> \</p>
+\<h3 align="center">   Building Intelligent Systems | Transforming Enterprise Operations | Creating Measurable Impact \</h3>
