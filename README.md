@@ -2,7 +2,7 @@
 
 ### ITSM | Digital Transformation | AI-Enabled Enterprise Operations
 
-**9+ Years in Enterprise IT | ITIL | ServiceNow | Power BI | AI & Automation**
+**10 Years in Enterprise IT | ITIL | ServiceNow | Power BI | AI & Automation**
 
 <p>
 <a href="https://www.linkedin.com/in/bsunanda/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -17,7 +17,7 @@
 
 ### 👩‍💻 About Me
 
-IT Service Management and Digital Transformation professional specializing in **Incident, Major Incident, Problem & Change Management, ITIL Process Governance, and AI-enabled Operations.**
+IT Service Management and Digital Transformation professional specializing in **Incident, Major Incident, Knowledge, CMDB, Availability, Continual Service Improvements, Problem & Change Management, ITIL Process Governance, and AI-enabled Operations.**
 
 Currently driving enterprise service delivery and manufacturing IT operational excellence at Eli Lilly and Company.
 
