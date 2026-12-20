@@ -43,34 +43,13 @@ I am particularly interested in applying emerging technologies to complex IT env
 
 ## 🛠️ Technology Stack
 
-### ITSM & Enterprise Platforms
-<p>
-  <img src="https://shields.io" alt="ServiceNow" />
-  <img src="https://shields.io" alt="ITIL" />
-  <img src="https://shields.io" alt="Microsoft Power Platform" />
-</p>
+### ITSM & Enterprise Platforms : ServiceNow, ITIL, Microsoft Power Platform
 
-### Data & Analytics
-<p>
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="Power BI" />
-</p>
+### Data & Analytics : Power BI, SQL, Python
 
-### AI & Automation
-<p>
-  <img src="https://shields.io" alt="Artificial Intelligence" />
-  <img src="https://shields.io" alt="Generative AI" />
-  <img src="https://shields.io" alt="Power Automate" />
-</p>
+### AI & Automation : Power Automate, Generative AI, Artificial Intelligence
 
-### Development & Collaboration
-<p>
-  <img src="https://shields.io" alt="GitHub" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="HTML5" />
-</p>
-
+### Development & Collaboration: GitHub, JavaScript, HTML5
 
 ---
 
@@ -113,7 +92,7 @@ Exploring Microsoft Power Platform and automation opportunities to streamline en
 - ITIL Foundation
 - ITIL Intermediate
 - EXIN SIAM
-- Microsoft Power Platform Fundamentals
+- PL-900 Microsoft Power Platform Fundamentals
 
 ---
 
