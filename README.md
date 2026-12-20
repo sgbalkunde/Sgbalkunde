@@ -6,6 +6,7 @@
 <div align="center">
   <h1>Hi, I'm Sunanda Balkunde 👋</h1>
   <h3>AI-Driven IT Service Management | Digital Transformation | Enterprise Technology</h3>
+  <h3>Building Intelligent Systems | Transforming Enterprise Operations | Creating Measurable Impact</h3>
 </div>
 
 ---
@@ -136,7 +137,3 @@ I am interested in collaborating with professionals, researchers, and technology
 - Digital Transformation
 - Pharmaceutical Manufacturing Technology
 - Data Analytics & Intelligent Automation
-
-\<p align="center">   \<a href="[https://github.com/sgbalkunde](https://github.com/sgbalkunde)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
-
-\<h3 align="center">   Building Intelligent Systems | Transforming Enterprise Operations | Creating Measurable Impact \</h3>
