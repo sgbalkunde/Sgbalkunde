@@ -1,15 +1,21 @@
-\<h1 align="center">Hi, I'm Sunanda Balkunde 👋\</h1>
-
-\<h3 align="center">AI-Driven IT Service Management | Digital Transformation | Enterprise Technology\</h3>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/sgbalkunde](https://github.com/sgbalkunde)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
+<div align="center">
+  <h1>Hi, I'm Sunanda Balkunde 👋</h1>
+  <h3>AI-Driven IT Service Management | Digital Transformation | Enterprise Technology</h3>
+  <p>
+    <a href="YOUR_LINKEDIN_URL">
+      <img src="https://shields.io" alt="LinkedIn Profile" />
+    </a>
+    <a href="YOUR_SERVICENOW_URL">
+      <img src="https://shields.io" alt="ServiceNow Profile" />
+    </a>
+    <a href="YOUR_NOTION_URL">
+      <img src="https://shields.io" alt="Notion Workspace" />
+    </a>
+    <a href="mailto:YOUR_EMAIL@EXAMPLE.COM">
+      <img src="https://shields.io" alt="Email Contact" />
+    </a>
+  </p>
+</div>
 
 ---
 
