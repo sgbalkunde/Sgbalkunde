@@ -1,20 +1,11 @@
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bsunanda/)
+[![ServiceNow](https://img.shields.io/badge/ServiceNow-Profile-lightgrey?style=flat&logo=servicenow&logoColor=white)](https://nowlearning.servicenow.com/lxp?id=nl_public&user=sbalkunde1341275)
+[![Notion](https://img.shields.io/badge/Notion-Workspace-black?style=flat&logo=notion&logoColor=white)](https://www.notion.so/Sunanda-Ganpati-Balkunde-fb3b35e67b064d3d8cc2117039c84f17)
+[![Email](https://img.shields.io/badge/Email-Contact-blue?style=flat&logo=gmail&logoColor=white)](mailto:sgbalkunde@gmail.com)
+
 <div align="center">
   <h1>Hi, I'm Sunanda Balkunde 👋</h1>
   <h3>AI-Driven IT Service Management | Digital Transformation | Enterprise Technology</h3>
-  <p>
-    <a href="YOUR_LINKEDIN_URL">
-      <img src="https://shields.io" alt="LinkedIn Profile" />
-    </a>
-    <a href="YOUR_SERVICENOW_URL">
-      <img src="https://shields.io" alt="ServiceNow Profile" />
-    </a>
-    <a href="YOUR_NOTION_URL">
-      <img src="https://shields.io" alt="Notion Workspace" />
-    </a>
-    <a href="mailto:YOUR_EMAIL@EXAMPLE.COM">
-      <img src="https://shields.io" alt="Email Contact" />
-    </a>
-  </p>
 </div>
 
 ---
@@ -51,37 +42,34 @@ I am particularly interested in applying emerging technologies to complex IT env
 
 ## 🛠️ Technology Stack
 
-**ITSM & Enterprise Platforms**
+### ITSM & Enterprise Platforms
+<p>
+  <img src="https://shields.io" alt="ServiceNow" />
+  <img src="https://shields.io" alt="ITIL" />
+  <img src="https://shields.io" alt="Microsoft Power Platform" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge\&logo=servicenow\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/ITIL-005A9C?style=for-the-badge](https://img.shields.io/badge/ITIL-005A9C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft_Power_Platform-742774?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Microsoft_Power_Platform-742774?style=for-the-badge\&logo=microsoft\&logoColor=white)" />
-\</p>
+### Data & Analytics
+<p>
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="Power BI" />
+</p>
 
-**Data & Analytics**
+### AI & Automation
+<p>
+  <img src="https://shields.io" alt="Artificial Intelligence" />
+  <img src="https://shields.io" alt="Generative AI" />
+  <img src="https://shields.io" alt="Power Automate" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-\</p>
+### Development & Collaboration
+<p>
+  <img src="https://shields.io" alt="GitHub" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="HTML5" />
+</p>
 
-**AI & Automation**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge\&logo=powerautomate\&logoColor=white)" />
-\</p>
-
-**Development & Collaboration**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-\</p>
 
 ---
 
